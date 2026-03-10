@@ -1,0 +1,9 @@
+TicketID,Name,Email,IssueType,Priority,Description,Timestamp
+T001,Nithesh P,nithesh@gmail.com,wifi,High,Wifi not working,2026-03-10 09:00
+T002,Rakesh P,Rakesh@gmail.com,login,Medium,Unable to login,2026-03-10 10:00
+,Rakshith B,rakshith@gmail.com,software,Low,Need software installation,2026-03-10 11:00
+T004,Ranjith L,ranjithgmail.com,wifi,High,Connection drops,2026-03-10 12:00
+T005,Ram,ram@gmail.com,wifi,Urgent,Wifi issue,2026-03-10 13:00
+T006,Sam,sam@gmail.com,printer,Low,Printer not working,2026-03-10 14:00
+T007,Nithesh P,nithesh@gmail.com,wifi,High,Wifi issue again,2026-03-10 09:30
+T008,Nithesh P,nithesh@gmail.com,wifi,Low,Wifi issue next day,2026-03-11 11:00

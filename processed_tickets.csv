@@ -1,0 +1,5 @@
+TicketID,Name,Email,IssueType,Priority,AssignedTeam,SLA_Deadline
+T001,Nithesh P,nithesh@gmail.com,wifi,high,Network,2026-03-10 13:00:00
+T002,Rakesh P,Rakesh@gmail.com,login,medium,IT Support,2026-03-11 10:00:00
+TKT-1001,Rakshith B,rakshith@gmail.com,software,low,Applications,2026-03-13 11:00:00
+T008,Nithesh P,nithesh@gmail.com,wifi,low,Network,2026-03-14 11:00:00

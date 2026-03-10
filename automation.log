@@ -1,0 +1,69 @@
+2026-03-10 12:22:26,272 - INFO - Automation started
+2026-03-10 12:22:26,295 - INFO - Automation completed successfully
+2026-03-10 12:24:25,053 - INFO - Automation started
+2026-03-10 12:24:25,075 - INFO - Automation completed successfully
+2026-03-10 12:54:19,627 - INFO - Automation started
+2026-03-10 12:54:19,636 - INFO - Total tickets loaded: 8
+2026-03-10 12:54:19,638 - WARNING - Invalid email detected: mikegmail.com
+2026-03-10 12:54:19,638 - WARNING - Invalid priority detected: urgent
+2026-03-10 12:54:19,638 - WARNING - Unknown issue type: printer
+2026-03-10 12:54:19,639 - INFO - Valid tickets after validation: 5
+2026-03-10 12:54:19,641 - INFO - Ticket processed: T001
+2026-03-10 12:54:19,641 - INFO - Ticket processed: T002
+2026-03-10 12:54:19,641 - INFO - Generated new ticket ID: TKT-1001
+2026-03-10 12:54:19,642 - INFO - Ticket processed: TKT-1001
+2026-03-10 12:54:19,642 - WARNING - Duplicate ticket detected for john@gmail.com (wifi)
+2026-03-10 12:54:19,642 - INFO - Ticket processed: T008
+2026-03-10 12:54:19,648 - INFO - Processed tickets: 4
+2026-03-10 12:54:19,648 - INFO - Rejected tickets: 4
+2026-03-10 12:54:19,651 - INFO - Summary report generated
+2026-03-10 12:54:19,651 - INFO - Automation completed successfully
+2026-03-10 12:57:43,165 - INFO - Automation started
+2026-03-10 12:57:43,174 - INFO - Total tickets loaded: 8
+2026-03-10 12:57:43,175 - WARNING - Invalid email detected: mikegmail.com
+2026-03-10 12:57:43,175 - WARNING - Invalid priority detected: urgent
+2026-03-10 12:57:43,175 - WARNING - Unknown issue type: printer
+2026-03-10 12:57:43,176 - INFO - Valid tickets after validation: 5
+2026-03-10 12:57:43,177 - INFO - Ticket processed: T001
+2026-03-10 12:57:43,178 - INFO - Ticket processed: T002
+2026-03-10 12:57:43,178 - INFO - Generated new ticket ID: TKT-1001
+2026-03-10 12:57:43,178 - INFO - Ticket processed: TKT-1001
+2026-03-10 12:57:43,178 - WARNING - Duplicate ticket detected for john@gmail.com (wifi)
+2026-03-10 12:57:43,178 - INFO - Ticket processed: T008
+2026-03-10 12:57:43,185 - INFO - Processed tickets: 4
+2026-03-10 12:57:43,185 - INFO - Rejected tickets: 4
+2026-03-10 12:57:43,188 - INFO - Summary report generated
+2026-03-10 12:57:43,188 - INFO - Automation completed successfully
+2026-03-10 13:13:35,332 - INFO - Automation started
+2026-03-10 13:13:35,340 - INFO - Total tickets loaded: 8
+2026-03-10 13:13:35,341 - WARNING - Invalid email detected: ranjithgmail.com
+2026-03-10 13:13:35,342 - WARNING - Invalid priority detected: urgent
+2026-03-10 13:13:35,342 - WARNING - Unknown issue type: printer
+2026-03-10 13:13:35,343 - INFO - Valid tickets after validation: 5
+2026-03-10 13:13:35,344 - INFO - Ticket processed: T001
+2026-03-10 13:13:35,344 - INFO - Ticket processed: T002
+2026-03-10 13:13:35,344 - INFO - Generated new ticket ID: TKT-1001
+2026-03-10 13:13:35,344 - INFO - Ticket processed: TKT-1001
+2026-03-10 13:13:35,344 - WARNING - Duplicate ticket detected for nithesh@gmail.com (wifi)
+2026-03-10 13:13:35,345 - INFO - Ticket processed: T008
+2026-03-10 13:13:35,350 - INFO - Processed tickets: 4
+2026-03-10 13:13:35,351 - INFO - Rejected tickets: 4
+2026-03-10 13:13:35,354 - INFO - Summary report generated
+2026-03-10 13:13:35,354 - INFO - Automation completed successfully
+2026-03-10 13:44:06,384 - INFO - Automation started
+2026-03-10 13:44:06,393 - INFO - Total tickets loaded: 8
+2026-03-10 13:44:06,394 - WARNING - Invalid email detected: ranjithgmail.com
+2026-03-10 13:44:06,394 - WARNING - Invalid priority detected: urgent
+2026-03-10 13:44:06,394 - WARNING - Unknown issue type: printer
+2026-03-10 13:44:06,395 - INFO - Valid tickets after validation: 5
+2026-03-10 13:44:06,396 - INFO - Ticket processed: T001
+2026-03-10 13:44:06,396 - INFO - Ticket processed: T002
+2026-03-10 13:44:06,396 - INFO - Generated new ticket ID: TKT-1001
+2026-03-10 13:44:06,396 - INFO - Ticket processed: TKT-1001
+2026-03-10 13:44:06,397 - WARNING - Duplicate ticket detected for nithesh@gmail.com (wifi)
+2026-03-10 13:44:06,397 - INFO - Ticket processed: T008
+2026-03-10 13:44:06,398 - INFO - Processed tickets: 4
+2026-03-10 13:44:06,398 - INFO - Rejected tickets: 4
+2026-03-10 13:44:06,406 - INFO - All output files saved successfully
+2026-03-10 13:44:06,406 - INFO - Summary report generated
+2026-03-10 13:44:06,406 - INFO - Automation completed successfully

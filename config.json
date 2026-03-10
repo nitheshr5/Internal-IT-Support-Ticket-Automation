@@ -1,0 +1,14 @@
+{
+  "sla_hours": {
+    "high": 4,
+    "medium": 24,
+    "low": 72
+  },
+  "teams": {
+    "wifi": "Network",
+    "login": "IT Support",
+    "software": "Applications",
+    "hardware": "Infrastructure",
+    "other": "General"
+  }
+}

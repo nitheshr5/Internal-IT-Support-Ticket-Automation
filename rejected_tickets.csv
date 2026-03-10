@@ -1,0 +1,5 @@
+TicketID,Name,Email,IssueType,Priority,Description,Timestamp,Reason
+T004,Ranjith L,ranjithgmail.com,wifi,High,Connection drops,2026-03-10 12:00,Invalid Email
+T005,Ram,ram@gmail.com,wifi,Urgent,Wifi issue,2026-03-10 13:00,Invalid Priority
+T006,Sam,sam@gmail.com,printer,Low,Printer not working,2026-03-10 14:00,Unknown Issue Type
+T007,Nithesh P,nithesh@gmail.com,wifi,High,Wifi issue again,2026-03-10 09:30,Duplicate Ticket
